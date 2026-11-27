@@ -1,6 +1,10 @@
 # Tarsila-ASR: A Multi-Domain Test Suite for Benchmarking Brazilian Portuguese Speech Recognition
 ## Test Dataset Link: [https://huggingface.co/datasets/nilc-nlp/TARSILA-ASR]
 
+Interspeech 2026 Paper:
+----------------
+[https://www.isca-archive.org/interspeech_2026/leal26_interspeech.html]
+
 Citing this work:
 -----------------
 ````
